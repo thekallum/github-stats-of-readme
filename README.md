@@ -299,21 +299,24 @@ Contribuições são sempre bem-vindas! Se você tem uma ideia de melhoria:
 5. Abra um Pull Request no repositório original
 
 ---
-
+ 
 ## <a id="licenca"></a>⚖️ Licença
-
-Este projeto está licenciado sob a **Apache License 2.0**.
-
+ 
+Este projeto está licenciado sob a **Mozilla Public License 2.0 (MPL-2.0)**.
+ 
 ### Resumo:
-* ✅ **Você pode:** Usar comercialmente, modificar, distribuir e sublicenciar.
-* ❌ **Você NÃO pode:** Usar o nome do autor ou marcas registradas para endossar produtos derivados sem permissão explícita.
-* 🏷️ **Obrigatório:** Incluir uma cópia da licença e os avisos de copyright originais em qualquer redistribuição.
-* 🛡️ **Garantia:** O software é fornecido "como está", sem garantias, e inclui uma cláusula de proteção de patentes para os usuários.
+* ✅ **Você pode:** Usar comercialmente, modificar, distribuir, usar de forma privada e contar com a concessão de patentes dos contribuidores.
+* ❌ **Você NÃO pode:** Usar o nome, as marcas ou os logotipos do autor sem permissão, nem responsabilizá-lo pelo uso do software.
+* 🏷️ **Obrigatório:** Disponibilizar o código-fonte dos arquivos cobertos pela licença, incluindo as suas modificações, sob a mesma MPL 2.0 (*copyleft* por arquivo), e manter os avisos de licença e de copyright.
+* 🧩 **Flexibilidade:** Você pode combinar o código com arquivos próprios, que podem ter outra licença, desde que cumpra a MPL 2.0 nos arquivos cobertos por ela.
+* 🛡️ **Garantia:** O software é fornecido "como está", sem garantias de qualquer tipo.
+* 
 
 > [!NOTE]
-> O [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) original possui sua própria licença MIT, que deve ser respeitada ao usar a ferramenta base. Esta licença Apache 2.0 aplica-se especificamente ao Dockerfile e às configurações de deploy desenvolvidas para containerização.
+> O [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) original possui sua própria licença MIT, que deve ser respeitada ao usar a ferramenta base. Esta licença Mozilla Public License 2.0 aplica-se especificamente ao Dockerfile e às configurações de deploy desenvolvidas para containerização.
 
-Para ler a licença completa, consulte o arquivo [LICENSE](./LICENSE) neste repositório.
+> [!TIP]
+> Já que esse resumo não substitui a licença caso queira ler o texto legal completo, consulte o arquivo [LICENSE](./LICENSE) neste repositório ou a [página oficial da MPL 2.0](https://www.mozilla.org/en-US/MPL/2.0/).
 
 ---
 

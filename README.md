@@ -6,7 +6,7 @@
 ![Status](https://img.shields.io/badge/Status-Concluido-green?logo=github&style=for-the-badge)
 ![Docker](https://img.shields.io/badge/Docker-Enabled-blue.svg?logo=docker&logoColor=white&style=for-the-badge)
 ![Node.js](https://img.shields.io/badge/Node.js-20-success?logo=node.js&logoColor=white&style=for-the-badge)
-![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg?logo=apache&style=for-the-badge)
+![License: MPL 2.0](https://img.shields.io/badge/License-MPL_2.0-brightgreen.svg?logo=mozilla&style=for-the-badge)
 
 **Visualize suas estatísticas do GitHub em tempo real.**
 <br>
